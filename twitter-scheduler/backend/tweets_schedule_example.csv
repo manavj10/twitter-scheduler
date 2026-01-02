@@ -1,0 +1,11 @@
+tweet_id,tweet_text,scheduled_date,scheduled_time,tweet_type,thread_position,thread_id,media_url,hashtags,status,post_url
+1,"Just shipped a new feature! 🚀 Our AI-powered analytics dashboard is now live. Check it out and let me know what you think! #TechTwitter #SaaS",2024-01-15,09:30,single,,,,"#TechTwitter,#SaaS",pending,
+2,"Here's what I learned building a SaaS product in 2024 (thread) 🧵",2024-01-15,14:00,thread,1,thread_1,,,pending,
+3,"1/ Start with a real problem. Don't build in a vacuum. Talk to potential customers BEFORE you write a single line of code. #Startup",2024-01-15,14:00,thread,2,thread_1,,"#Startup",pending,
+4,"2/ Ship early and iterate. Your first version doesn't need to be perfect. Get feedback from real users and improve based on their needs.",2024-01-15,14:00,thread,3,thread_1,,,pending,
+5,"3/ Focus on ONE thing and do it exceptionally well. Don't try to be everything to everyone. Niche down and own your space.",2024-01-15,14:00,thread,4,thread_1,,,pending,
+6,"Monday motivation: The best time to start was yesterday. The second best time is now. What are you working on today? 💪 #IndieHacker",2024-01-16,09:00,single,,,,"#IndieHacker",pending,
+7,"Pro tip for developers: Always write code like the person maintaining it is a violent psychopath who knows where you live. 😅 #DevCommunity",2024-01-16,15:30,single,,,,"#DevCommunity",pending,
+8,"AI is not here to replace developers. It's here to make us 10x more productive. Embrace it, learn it, use it. #AI #WebDev",2024-01-17,10:00,single,,,,#AI,pending,
+9,"Working on a new blog post about scaling Node.js applications. What topics would you like me to cover? Drop your suggestions below! 👇",2024-01-17,16:00,single,,,,,pending,
+10,"Friday feeling: Deployed to production without breaking anything. Best feeling ever! 🎉 #100DaysOfCode",2024-01-19,17:00,single,,,,"#100DaysOfCode",pending,

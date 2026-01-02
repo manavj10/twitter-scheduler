@@ -1,5 +1,51 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## 🐦 Twitter Auto-Scheduler
+
+This project includes a complete **Python-based background agent** for automated tweet scheduling. The Twitter Auto-Scheduler posts tweets based on a CSV schedule with support for threads, rate limiting, retry logic, email reports, and a real-time web dashboard.
+
+### Features
+- ✅ Automated tweet posting at scheduled times
+- ✅ Thread handling with proper sequencing
+- ✅ Rate limiting with safety buffers
+- ✅ Retry logic for failed tweets
+- ✅ Media upload support (images/videos)
+- ✅ Email reports
+- ✅ Real-time web dashboard
+- ✅ Comprehensive validation
+- ✅ Dry run mode for testing
+
+### Quick Start
+
+```bash
+cd twitter-scheduler/backend
+python setup.py
+# Edit .env with your Twitter API credentials
+python scheduler.py validate
+python scheduler.py start
+```
+
+### Documentation
+- [Twitter Scheduler README](twitter-scheduler/README.md) - Overview
+- [Backend Documentation](twitter-scheduler/backend/README.md) - Complete guide
+- [Quick Start Guide](twitter-scheduler/backend/QUICKSTART.md) - Get started in 5 minutes
+- [Usage Examples](twitter-scheduler/backend/EXAMPLES.md) - Real-world examples
+- [Implementation Summary](TWITTER_SCHEDULER_IMPLEMENTATION.md) - Technical details
+
+### CLI Commands
+```bash
+python scheduler.py start      # Start the scheduler
+python scheduler.py stop       # Stop gracefully
+python scheduler.py status     # Show status
+python scheduler.py validate   # Validate setup
+python scheduler.py test       # Dry run mode
+python scheduler.py dashboard  # Open web dashboard
+```
+
+---
+
+## Next.js Application
+
 ## Getting Started
 
 First, run the development server:

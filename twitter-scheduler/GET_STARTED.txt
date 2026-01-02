@@ -1,0 +1,158 @@
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║          🐦 TWITTER AUTO-SCHEDULER - GET STARTED 🚀               ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
+
+Welcome! Here's how to get your Twitter Auto-Scheduler running:
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 1: Navigate to Backend                                      │
+└───────────────────────────────────────────────────────────────────┘
+
+  cd twitter-scheduler/backend
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 2: Install Dependencies                                     │
+└───────────────────────────────────────────────────────────────────┘
+
+  python setup.py
+
+  OR manually:
+  
+  pip install -r requirements.txt
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 3: Configure Credentials                                    │
+└───────────────────────────────────────────────────────────────────┘
+
+  1. Copy example: cp .env.example .env
+  2. Edit .env and add your Twitter API credentials
+  3. Get credentials from: https://developer.twitter.com
+  
+  Required:
+  - TWITTER_API_KEY
+  - TWITTER_API_SECRET
+  - TWITTER_ACCESS_TOKEN
+  - TWITTER_ACCESS_TOKEN_SECRET
+  - TWITTER_BEARER_TOKEN
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 4: Set Up Tweet Schedule                                    │
+└───────────────────────────────────────────────────────────────────┘
+
+  1. Copy example: cp tweets_schedule_example.csv tweets_schedule.csv
+  2. Edit tweets_schedule.csv
+  3. Update scheduled_date to FUTURE dates
+  4. Update scheduled_time to your preferred times
+  5. Modify tweet_text with your content
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 5: Validate Your Setup                                      │
+└───────────────────────────────────────────────────────────────────┘
+
+  python scheduler.py validate
+
+  This checks:
+  ✓ Twitter credentials are valid
+  ✓ CSV format is correct
+  ✓ Tweet texts are under 280 characters
+  ✓ Dates and times are valid
+  ✓ Configuration is valid
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 6: Test in Dry Run Mode                                     │
+└───────────────────────────────────────────────────────────────────┘
+
+  python scheduler.py test
+
+  This simulates posting WITHOUT actually tweeting.
+  Press Ctrl+C to stop after observing output.
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ STEP 7: Start the Scheduler!                                     │
+└───────────────────────────────────────────────────────────────────┘
+
+  python scheduler.py start
+
+  The scheduler will:
+  ✓ Check for pending tweets every 5 minutes
+  ✓ Post tweets at their scheduled times
+  ✓ Handle threads automatically
+  ✓ Respect rate limits
+  ✓ Log everything
+  ✓ Send daily email reports (if configured)
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ MONITORING                                                        │
+└───────────────────────────────────────────────────────────────────┘
+
+  View Dashboard:    python scheduler.py dashboard
+  Check Status:      python scheduler.py status
+  View Logs:         tail -f posting_log.txt
+  Stop Scheduler:    python scheduler.py stop
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ USEFUL COMMANDS                                                   │
+└───────────────────────────────────────────────────────────────────┘
+
+  python scheduler.py start      # Start the agent
+  python scheduler.py stop       # Stop gracefully
+  python scheduler.py status     # Show current status
+  python scheduler.py validate   # Validate setup
+  python scheduler.py test       # Dry run mode
+  python scheduler.py dashboard  # Open web dashboard
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ DOCUMENTATION                                                     │
+└───────────────────────────────────────────────────────────────────┘
+
+  README.md                - Complete documentation
+  QUICKSTART.md            - 5-minute quick start
+  EXAMPLES.md              - Real-world usage examples
+  ACCEPTANCE_CRITERIA.md   - Implementation details
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ TROUBLESHOOTING                                                   │
+└───────────────────────────────────────────────────────────────────┘
+
+  "Invalid credentials"
+  → Check .env file
+  → Verify Elevated Access on Twitter Developer Portal
+
+  "CSV file not found"
+  → cp tweets_schedule_example.csv tweets_schedule.csv
+
+  "Tweets not posting"
+  → Check posting_log.txt
+  → Verify dates are in the future
+  → Run: python scheduler.py validate
+
+
+┌───────────────────────────────────────────────────────────────────┐
+│ SUPPORT                                                           │
+└───────────────────────────────────────────────────────────────────┘
+
+  1. Check posting_log.txt for detailed errors
+  2. Run: python scheduler.py validate
+  3. Review README.md for comprehensive guide
+  4. Check Twitter API status
+
+
+╔═══════════════════════════════════════════════════════════════════╗
+║                                                                   ║
+║  🎉 You're ready! Happy tweeting! 🐦                             ║
+║                                                                   ║
+║  Questions? Read: backend/README.md                              ║
+║                                                                   ║
+╚═══════════════════════════════════════════════════════════════════╝
